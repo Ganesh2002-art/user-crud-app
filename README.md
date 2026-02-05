@@ -1,70 +1,124 @@
-# Getting Started with Create React App
+User CRUD React Application
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple and extensible React-based CRUD (Create, Read, Update, Delete) web application to manage user data.
+The application is designed with scalability and maintainability in mind using a configuration-driven form architecture.
 
-## Available Scripts
+🔗 Live Demo: https://strong-kelpie-106a4e.netlify.app/
 
-In the project directory, you can run:
+📦 Source Code: https://github.com/Ganesh2002-art/user-crud-app
 
-### `npm start`
+Tech Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Frontend: React (JavaScript)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Mock Backend: JSON-server
 
-### `npm test`
+Styling: Plain CSS
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Deployment: Netlify (auto-deployed from GitHub)
 
-### `npm run build`
+Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Create, read, update, and delete users
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Input validation for all required fields
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Clean and user-friendly UI
 
-### `npm run eject`
+Config-driven form rendering
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Easy to extend with new fields
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Proper separation of concerns (components, services, config)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+User Fields
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+First Name (required)
 
-## Learn More
+Last Name (required)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Email Address (required)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Phone Number (required, validated)
 
-### Code Splitting
+Setup Instructions (Local)
+1. Install dependencies
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+2. Start mock backend (JSON-server)
+npx json-server --watch db.json --port 5000
 
-### Analyzing the Bundle Size
+3. Start React application
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-### Making a Progressive Web App
+The app will run on http://localhost:3000
+Mock API will be available at http://localhost:5000/users
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+API Details
 
-### Advanced Configuration
+Since backend API details were not provided, JSON-server is used as a mock REST API.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Supported endpoints:
 
-### Deployment
+GET /users
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+POST /users
 
-### `npm run build` fails to minify
+PUT /users/:id
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+DELETE /users/:id
+
+The frontend is fully decoupled from the backend and can be connected to a real API without UI changes.
+
+Extensibility (Key Design Highlight)
+
+The user form is configuration-driven.
+
+How to add a new field
+
+Open src/config/userFormConfig.js
+
+Add a new field configuration object
+
+No changes are required in form UI or validation logic
+
+Example:
+
+{
+  name: "dateOfBirth",
+  label: "Date of Birth",
+  type: "date",
+  required: false
+}
+
+
+This approach ensures minimal code changes and high maintainability.
+
+Design Decisions
+
+Used a service layer (services/userApi.js) for API abstraction
+
+Implemented config-based form rendering for scalability
+
+Kept UI clean and minimal using plain CSS
+
+Mock backend used as permitted in the assignment
+
+Deployment
+
+The frontend is deployed on Netlify
+
+Netlify automatically builds and deploys from the GitHub repository
+
+Mock backend (JSON-server) is intended for local development and testing
+
+Assumptions
+
+Backend API can be replaced with a real service without frontend refactoring
+
+Authentication and authorization are out of scope for this task
+
+Author
+
+Siva Naga Ganesh Babi Devana
