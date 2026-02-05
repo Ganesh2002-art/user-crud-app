@@ -1,0 +1,176 @@
+/* Global reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page background */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f6f8;
+  color: #333;
+}
+
+/* Main container */
+.container {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Headings */
+h2 {
+  margin-bottom: 16px;
+  text-align: center;
+  color: #222;
+}
+
+/* Form layout */
+form {
+  margin-bottom: 24px;
+}
+
+/* Label */
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Input fields */
+input {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border 0.2s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* Validation error */
+span {
+  display: block;
+  margin-bottom: 8px;
+  color: #d93025;
+  font-size: 12px;
+}
+
+/* Buttons */
+button {
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Primary button */
+form button {
+  width: 100%;
+  margin-top: 6px;
+  background: #007bff;
+  color: white;
+}
+
+form button:hover {
+  background: #0056b3;
+}
+
+/* User list */
+
+
+ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+/* User item */
+/* User list item layout */
+.user-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-email {
+  font-size: 13px;
+  color: #555;
+  word-break: break-word;
+}
+
+/* Action buttons */
+.user-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.edit-btn {
+  background: #6c757d;
+  color: #fff;
+}
+
+.edit-btn:hover {
+  background: #5a6268;
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: #fff;
+}
+
+.delete-btn:hover {
+  background: #b52a37;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  margin-bottom: 8px;
+  background: #f9f9f9;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* Buttons inside list */
+li button {
+  margin-left: 6px;
+  background: #6c757d;
+  color: white;
+}
+
+li button:hover {
+  background: #5a6268;
+}
+
+/* Delete button */
+li button:last-child {
+  background: #dc3545;
+}
+
+li button:last-child:hover {
+  background: #b52a37;
+}
